@@ -1,0 +1,416 @@
+/* Dashboard.css */
+.dashboard {
+  min-height: 100vh;
+  background-color: rgb(249, 250, 251);
+}
+
+.dashboard-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 640px) {
+  .dashboard-container {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-container {
+    padding: 2rem;
+  }
+}
+
+.header-section {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.header-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: rgb(17, 24, 39);
+  margin-bottom: 0.5rem;
+}
+
+.header-description {
+  color: rgb(75, 85, 99);
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.activity-section {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+}
+
+.activity-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: rgb(17, 24, 39);
+  margin-bottom: 1rem;
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 16rem;
+  background-color: rgb(249, 250, 251);
+  border-radius: 0.5rem;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loading-spinner {
+  height: 2rem;
+  width: 2rem;
+  margin-bottom: 1rem;
+  border-top: 2px solid rgb(59, 130, 246);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  color: rgb(107, 114, 128);
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stats-section {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+}
+
+.stats-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: rgb(17, 24, 39);
+  margin-bottom: 1rem;
+}
+
+.stats-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stat-card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.current-exercise {
+  background-color: rgb(239, 246, 255);
+}
+
+.exercise-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgb(59, 130, 246);
+}
+
+.exercise-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: rgb(17, 24, 39);
+  text-transform: capitalize;
+}
+
+.count-card {
+  background-color: rgb(240, 253, 244);
+}
+
+.count-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgb(34, 197, 94);
+}
+
+.count-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgb(17, 24, 39);
+}
+
+.tips-section {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+}
+
+.tips-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: rgb(17, 24, 39);
+  margin-bottom: 1rem;
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: rgb(75, 85, 99);
+}
+
+.tip-item {
+  display: flex;
+  align-items: flex-start;
+}
+
+.tip-bullet {
+  color: rgb(59, 130, 246);
+  margin-right: 0.5rem;
+}
+
+
+/* Add these styles to the end of your Dashboard.css file */
+
+/* Enhanced visibility for stats and tips sections */
+.highlighted-section {
+  border-left: 4px solid rgb(79, 70, 229);
+  transition: all 0.3s ease;
+}
+
+.highlighted-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.stats-title, .tips-title {
+  display: flex;
+  align-items: center;
+  color: rgb(79, 70, 229);
+  font-size: 1.35rem;
+}
+
+.stats-icon, .tips-icon {
+  margin-right: 0.5rem;
+  font-size: 1.5rem;
+}
+
+/* Make count value more prominent */
+.count-card {
+  background-color: rgb(240, 253, 244);
+  border: 2px solid rgb(34, 197, 94);
+  transition: all 0.3s ease;
+}
+
+.count-card:hover {
+  background-color: rgb(220, 252, 231);
+}
+
+.count-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: rgb(22, 163, 74);
+  text-align: center;
+  margin: 0.5rem 0;
+}
+
+/* Enhance tips section */
+.tip-item {
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s;
+}
+
+.tip-item:hover {
+  background-color: rgb(243, 244, 246);
+}
+
+.tip-bullet {
+  color: rgb(79, 70, 229);
+  font-size: 1.25rem;
+  margin-right: 0.75rem;
+}
+
+/* Responsive improvements for mobile */
+@media (max-width: 768px) {
+  .stats-container {
+    margin-top: 1rem;
+  }
+  
+  .count-value {
+    font-size: 2rem;
+  }
+  
+  .stats-title, .tips-title {
+    font-size: 1.25rem;
+  }
+}
+
+/* Add these styles to your Dashboard.css file */
+
+/* Stats Banner - New prominent display at the top */
+.stats-banner {
+  background: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+  border-radius: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.stats-banner-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.banner-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 0.5rem;
+  min-width: 150px;
+  backdrop-filter: blur(5px);
+}
+
+.banner-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.banner-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  text-transform: capitalize;
+  margin-top: 0.25rem;
+}
+
+.count-info .banner-value {
+  font-size: 2.25rem;
+  color: #FBBF24;
+}
+
+/* Tips Banner */
+.tips-banner {
+  background-color: white;
+  border-radius: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #FBBF24;
+}
+
+.tips-banner-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.tips-banner-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #4F46E5;
+  margin: 0;
+}
+
+.tips-icon {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.tips-banner-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tip-banner-item {
+  flex: 1 1 250px;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background-color: #F9FAFB;
+  border-radius: 0.375rem;
+  font-size: 0.95rem;
+  color: #4B5563;
+}
+
+.tip-bullet {
+  color: #FBBF24;
+  font-size: 1.25rem;
+  margin-right: 0.5rem;
+}
+
+/* Update main content to be full width */
+.main-content {
+  display: block;
+  width: 100%;
+}
+
+.activity-section {
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stats-banner-content {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .banner-item {
+    width: 100%;
+  }
+  
+  .tips-banner-content {
+    flex-direction: column;
+  }
+  
+  .tip-banner-item {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .banner-value {
+    font-size: 1.75rem;
+  }
+  
+  .count-info .banner-value {
+    font-size: 2.5rem;
+  }
+}
